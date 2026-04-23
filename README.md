@@ -185,7 +185,11 @@ MATCH (a:Article {reg_name: "NCU Student Examination Rules"})-[:CONTAINS_RULE]->
 RETURN a, r LIMIT 20
 ```
 
-*(Add screenshots of Neo4j Browser graph visualization here after running `build_kg.py`)*
+### KG Data Table View
+
+![KG Table Screenshot](kg_screenshot.png)
+
+The table shows the three-layer structure: **Regulation → Article → Rule**, with each Rule's `type`, `action`, and `result` fields extracted from the regulation text.
 
 ---
 
